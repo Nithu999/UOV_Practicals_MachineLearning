@@ -1,0 +1,34 @@
+Files in this repository (Jupyter checkpoint folders excluded):
+
+- .gitignore
+- 01_Python_Fundamentals/01_Python_Fundamentals.ipynb
+- 02_Data_Preprocessing/02_Data_Preprocessing.ipynb
+- 02_Data_Preprocessing/ML_Data_Preprocessing_Techniques.ipynb
+- 02_Data_Preprocessing/diabetes.csv
+- 03_Concept_Learning/Find_S/ConceptL_FindS.ipynb
+- 03_Concept_Learning/Find_S/FSData.csv
+- 03_Concept_Learning/Find_S/Find-S_Algorithm_Flow_Infographic.png
+- 04_Linear_Regression/Advertising/LR_Advertising_Dataset.csv
+- 04_Linear_Regression/Advertising/linearRegression_Multi_Ex2_Advertising.ipynb
+- 04_Linear_Regression/Height_Weight/LR_HeightWeight_Dataset.csv
+- 04_Linear_Regression/Height_Weight/linearRegression_Ex1_HeightWeight.ipynb
+- 04_Linear_Regression/Simple_Linear_Regression/linearRegression_Simple.ipynb
+- 05_Logistic_Regression/LogisticRegression.ipynb
+- 06_Decision_Trees/Steps_decision_tree_gini.png
+- 06_Decision_Trees/decision_tree_entropy.ipynb
+- 06_Decision_Trees/decision_tree_gini.ipynb
+- 06_Decision_Trees/weather_forecast.csv
+- 07_Naive_Bayes/2022_NaiveBayes_ChatGPT_Folder_Copy.ipynb
+- 07_Naive_Bayes/Bernoulli_Naive_Bayes.ipynb
+- 07_Naive_Bayes/bernoulli_naive_bayes_dataset.csv
+- 08_Support_Vector_Machines/Cell_Samples/SVM_CellSamples.ipynb
+- 08_Support_Vector_Machines/Cell_Samples/cell_samples.csv
+- 08_Support_Vector_Machines/Face_Recognition/Question_2_Face_Recognition_SVM.ipynb
+- 08_Support_Vector_Machines/Iris/SVM_Iris.ipynb
+- 09_Reference_Materials/Matplotlib_function.docx
+- 09_Reference_Materials/Summary.jpeg
+- 10_Other_ML_Practicals/Question_1_Final_Corrected_Code.ipynb
+- LEARNING_RECORD_TEMPLATE.md
+- README.md
+- SOURCES_AND_ATTRIBUTION.md
+- requirements.txt
