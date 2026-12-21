@@ -1,8 +1,8 @@
-# Machine Learning Learning Practicals
+# UOV Practicals – Machine Learning
 
-A collection of Machine Learning practical notebooks and supporting materials organized by topic. These materials are shared for learning and revision. Some notebooks originate from academic practical work; they are not presented as entirely independent implementations.
+A collection of Machine Learning practical notebooks and supporting materials from Computer Science studies at the University of Vavuniya (UOV), Sri Lanka. This repository is intended for learning, revision, and practice.
 
-## Topics
+## Topics covered
 - Python fundamentals
 - Data preprocessing
 - Find-S concept learning
@@ -10,14 +10,15 @@ A collection of Machine Learning practical notebooks and supporting materials or
 - Logistic regression
 - Decision trees
 - Naive Bayes
-- Support Vector Machines
+- Support Vector Machines (SVM)
 
-## Run locally
+## Getting started
 1. Clone this repository.
-2. Install dependencies: `pip install -r requirements.txt`
-3. Open the notebooks with Jupyter Notebook or JupyterLab.
+2. Install the required packages with `pip install -r requirements.txt` (when the requirements file is available).
+3. Open the notebooks using Jupyter Notebook, JupyterLab, or VS Code.
 
-Some notebooks may require datasets or paths specific to their original academic environment. Check each notebook before running it.
+## Important notes
+Some notebooks may rely on datasets or file paths from the original practical environment. Check the dataset paths before running them. Materials are shared as a learning collection; original academic code is not claimed as entirely independent work.
 
-## Attribution
-This is a learning collection based on academic practical materials. Original code and materials are preserved where possible; source details are documented only where known. Please do not interpret this repository as a claim that every notebook was independently authored.
+## Repository status
+The collection is being organized. Notebooks and datasets will be added in their respective topic folders.
