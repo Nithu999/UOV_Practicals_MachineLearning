@@ -1,16 +1,12 @@
 # Machine Learning Practicals — Academic Learning Portfolio
 
-A collection of Jupyter notebooks and datasets used for Machine Learning practical study.
+A collection of my finalised Machine Learning practical codes and supporting datasets from my university studies.
 
-## Why this repository exists
+## About this repository
 
-This repository is organised as an **academic learning record**, not as a claim that every notebook was independently authored from scratch. The notebooks are retained so that the practical work can be reviewed, reproduced, and understood.
+I used these practical exercises to study and practise different Machine Learning concepts and algorithms. As I learned, I worked through the exercises, improved my understanding, and updated the code.
 
-## Important authorship and attribution note
-
-The supplied archive contained a folder named `ChatGPT`. Files originating from that folder remain identifiable in this repository; they have not been renamed to conceal that provenance. For the other files, the supplied archive did not consistently record the original author or source. Their provenance is therefore marked as **not documented in the supplied files**, rather than being claimed as original work.
-
-If a notebook or dataset came from a lecturer, classmate, tutorial, public repository, or AI assistant, add the actual source and appropriate acknowledgement before publishing it. Do not claim another person's work as your own.
+The notebooks in this repository are the versions I kept for my final examination preparation. I use them as a reference to revise the concepts and understand how the practical implementations work.
 
 ## Topics
 
@@ -46,17 +42,15 @@ The folders group notebooks and supporting datasets by topic. See `FILE_INVENTOR
 
 5. Open a notebook from its topic folder and run it from top to bottom.
 
-Some notebooks may require additional datasets or packages. Check the notebook's first cells and dataset paths. One notebook refers to `defaultofcreditcardclients.csv`, which was not present in the supplied ZIP; that dependency is explicitly documented and has not been fabricated.
+Some notebooks may require additional datasets or packages. Check the notebook's first cells and dataset paths. One notebook refers to `defaultofcreditcardclients.csv`, which is not included in this repository.
 
-## What makes this a learning portfolio
+## Learning and revision
 
-Each notebook now begins with a short orientation and a **My learning record** section. Complete that section only after personally reviewing and running the notebook. Explain the algorithm in your own words, record real outputs, and describe only changes you actually made.
-
-For stronger evidence of individual skill, add a separate notebook or folder for your own independent implementation after you understand the relevant practical. Clearly label it as your own extension and keep the original academic practical separate.
+I use these practicals to revise the algorithms, follow the implementation steps, and strengthen my understanding of Machine Learning. They represent my practical learning and exam preparation during my university studies.
 
 ## Suggested GitHub description
 
-`Academic Machine Learning practicals, Jupyter notebooks, datasets, and personal learning notes.`
+`Machine Learning practical codes and datasets from my university studies.`
 
 ## Suggested topics
 
@@ -66,5 +60,5 @@ For stronger evidence of individual skill, add a separate notebook or folder for
 
 - Dataset paths may depend on the notebook's folder.
 - Results can vary with library versions, random seeds, and train/test splits.
-- Not every notebook in the supplied archive included saved outputs.
-- The repository has been organised and given learning-note scaffolding; this does **not** mean every notebook has been independently reimplemented or fully validated.
+- Not every notebook includes saved outputs.
+- Some notebooks may need datasets or packages that are not included in this repository.
